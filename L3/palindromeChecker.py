@@ -1,4 +1,5 @@
-﻿def is_palindrome(word):
+﻿# Palindrome Checker
+def is_palindrome(word: str):
     if not word.isalpha():
         return None
     clean = word.lower()
@@ -6,18 +7,14 @@
 
 
 def main():
-    while True:
-        word = input("\nIntrodu un cuvant: ").strip()
-        rez = is_palindrome(word)
-        if rez is None:
-            print("Eroare! Introdu doar litere.")
-        elif rez:
-            print(f"Cuvantul '{word}' este palindrom.")
-        else:
-            print(f"Cuvantul '{word}' NU este palindrom.")
-
-        if input("\nDoriti sa continuati? (da/nu): ").strip().lower() in ("nu", "n"):
-            break
+    word = input("Introdu un cuvant: ").strip()
+    rez = is_palindrome(word)
+    if rez is None:
+        print("Eroare! Introdu doar litere.")
+    elif rez:
+        print(f"Cuvantul '{word}' este palindrom.")
+    else:
+        print(f"Cuvantul '{word}' NU este palindrom.")
 
 
 if __name__ == "__main__":

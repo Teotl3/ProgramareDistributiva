@@ -1,20 +1,17 @@
-﻿import math
+﻿# Distance Between Points
+import math
 
 
-def distance(x1, y1, x2, y2):
+def distance(x1: float, y1: float, x2: float, y2: float) -> float:
     return math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
 
 
 def main():
-    while True:
-        x1 = float(input("\nx1: "))
-        y1 = float(input("y1: "))
-        x2 = float(input("x2: "))
-        y2 = float(input("y2: "))
-        print(f"Distanta: {distance(x1, y1, x2, y2):.4f}")
-
-        if input("\nDoriti sa continuati? (da/nu): ").strip().lower() in ("nu", "n"):
-            break
+    x1 = float(input("x1: "))
+    y1 = float(input("y1: "))
+    x2 = float(input("x2: "))
+    y2 = float(input("y2: "))
+    print(f"Distanta: {distance(x1, y1, x2, y2):.4f}")
 
 
 if __name__ == "__main__":
